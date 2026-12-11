@@ -1,0 +1,8 @@
+{
+  "version": "0.2.3",
+  "releaseName": "压哨 Buzzer v0.2.3",
+  "releaseNotes": "1. 修复 macOS 关闭主窗口或按 ⌘H 后无法从 Dock / 托盘重新打开的问题\n2. 修复托盘小窗与悬浮胶囊被 ⌘W / Alt+F4 意外销毁的问题\n3. 修复 Windows 关闭最小化到托盘后仍有后台进程残留的问题\n4. 三窗口主题、皮肤与中英文切换 0 延迟实时同步\n5. 修复画中画直播窗口关闭状态同步，补齐「我的关注」与 ⌘K 搜索双语",
+  "releaseUrl": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/tag/v0.2.3",
+  "publishedAt": "2026-12-11T07:50:00Z",
+  "assets": []
+}

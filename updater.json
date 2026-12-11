@@ -1,0 +1,15 @@
+{
+  "version": "0.2.5",
+  "notes": "macOS (.dmg) 与 Windows (.exe / .msi) 官方安装包，支持应用内自动更新",
+  "pub_date": "2026-12-11T10:10:50Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWHl5dUVXaGFvRTJ4MWZDcnIxSTNYTkN4Q25SbDc0RzJvbThrcjF3YmVmWXdqbzFmMGxTS2hBYmNZNVRiVWhqNmNlZ3FUS2ZCWFZ3YTV1NFJMMzY3MG4yYmRIcU1HUHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg2MDMxCWZpbGU6QnV6emVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNQo5L0NITUE5ZHQ4SHpIYVFENXdIaWx3ZVBrbitMWkx3TXlMVGNkNk1uMngzVGlTSTQ2bUptNlorT3Y1cFRUMVNnMWtoTWtUTkpFS1VNRlFSaDJuTXdEQT09Cg==",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWHl5dUVXaGFvRTFQT21lSWJlN1ZFdjVURUsvMUlEcHZBQmFNT2szM3BQK01aQnUyZEFod2gxeWhCbjErRXQrandGendOMzVSQlgvRHJySmdlVi9vaFlzUk5NalhXMndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgzODM4CWZpbGU6QnV6emVyXzAuMi41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNQo2dzZ2RjlvQUE3R2dOVUduaWlkay9lakwvb3QyK1FJMWw4dXBrMXhMWWRhUC8yNVZEOUhjRTZWM3NESGdiT3NjVzNxOFp4M2hKYmtwVWFhV3g5KzlCZz09Cg==",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer_0.2.5_x64-setup.exe"
+    }
+  }
+}

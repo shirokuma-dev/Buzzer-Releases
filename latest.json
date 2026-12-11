@@ -1,8 +1,34 @@
 {
-  "version": "0.2.3",
-  "releaseName": "压哨 Buzzer v0.2.3",
-  "releaseNotes": "1. 修复 macOS 关闭主窗口或按 ⌘H 后无法从 Dock / 托盘重新打开的问题\n2. 修复托盘小窗与悬浮胶囊被 ⌘W / Alt+F4 意外销毁的问题\n3. 修复 Windows 关闭最小化到托盘后仍有后台进程残留的问题\n4. 三窗口主题、皮肤与中英文切换 0 延迟实时同步\n5. 修复画中画直播窗口关闭状态同步，补齐「我的关注」与 ⌘K 搜索双语",
-  "releaseUrl": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/tag/v0.2.3",
-  "publishedAt": "2026-12-11T07:50:00Z",
-  "assets": []
+  "version": "0.2.5",
+  "releaseName": "压哨 Buzzer v0.2.5",
+  "releaseNotes": "macOS (.dmg) 与 Windows (.exe / .msi) 官方安装包，支持应用内自动更新",
+  "releaseUrl": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/tag/v0.2.5",
+  "publishedAt": "2026-12-11T10:10:50Z",
+  "assets": [
+    {
+      "name": "build_script_build.exe",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/build_script_build.exe",
+      "size": 266240
+    },
+    {
+      "name": "buzzer.exe",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/buzzer.exe",
+      "size": 12644352
+    },
+    {
+      "name": "Buzzer_0.2.5_aarch64.dmg",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer_0.2.5_aarch64.dmg",
+      "size": 8284276
+    },
+    {
+      "name": "Buzzer_0.2.5_x64-setup.exe",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer_0.2.5_x64-setup.exe",
+      "size": 4822798
+    },
+    {
+      "name": "Buzzer_0.2.5_x64_en-US.msi",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer_0.2.5_x64_en-US.msi",
+      "size": 6471680
+    }
+  ]
 }

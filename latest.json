@@ -1,34 +1,34 @@
 {
-  "version": "0.2.5",
-  "releaseName": "压哨 Buzzer v0.2.5",
+  "version": "0.2.6",
+  "releaseName": "压哨 Buzzer v0.2.6",
   "releaseNotes": "macOS (.dmg) 与 Windows (.exe / .msi) 官方安装包，支持应用内自动更新",
-  "releaseUrl": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/tag/v0.2.5",
-  "publishedAt": "2026-12-11T10:10:50Z",
+  "releaseUrl": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/tag/v0.2.6",
+  "publishedAt": "2026-12-14T07:16:27Z",
   "assets": [
     {
       "name": "build_script_build.exe",
-      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/build_script_build.exe",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.6/build_script_build.exe",
       "size": 266240
     },
     {
       "name": "buzzer.exe",
-      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/buzzer.exe",
-      "size": 12644352
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.6/buzzer.exe",
+      "size": 12652544
     },
     {
-      "name": "Buzzer_0.2.5_aarch64.dmg",
-      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer_0.2.5_aarch64.dmg",
-      "size": 8284276
+      "name": "Buzzer_0.2.6_aarch64.dmg",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.6/Buzzer_0.2.6_aarch64.dmg",
+      "size": 8289068
     },
     {
-      "name": "Buzzer_0.2.5_x64-setup.exe",
-      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer_0.2.5_x64-setup.exe",
-      "size": 4822798
+      "name": "Buzzer_0.2.6_x64-setup.exe",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.6/Buzzer_0.2.6_x64-setup.exe",
+      "size": 4828503
     },
     {
-      "name": "Buzzer_0.2.5_x64_en-US.msi",
-      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.5/Buzzer_0.2.5_x64_en-US.msi",
-      "size": 6471680
+      "name": "Buzzer_0.2.6_x64_en-US.msi",
+      "url": "https://github.com/shirokuma-dev/Buzzer-Releases/releases/download/v0.2.6/Buzzer_0.2.6_x64_en-US.msi",
+      "size": 6479872
     }
   ]
 }
